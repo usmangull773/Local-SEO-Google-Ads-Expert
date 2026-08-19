@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local SEO and Google Ads Growth Blueprint for DLP Irrigation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --plane:#f5f6f4;
+    --surface:#ffffff;
+    --ink:#0c0d0c;
+    --ink-2:#494946;
+    --muted:#8a8882;
+    --line:rgba(11,11,11,0.10);
+    --line-soft:rgba(11,11,11,0.06);
+    --blue:#2a78d6;
+    --blue-soft:#eaf2fc;
+    --green:#0c8a4d;
+    --green-soft:#e7f5ee;
+    --red:#c92f2f;
+    --red-soft:#fbe9e9;
+    --navy-1:#0e2a4d;
+    --navy-2:#123a63;
+    --radius:14px;
+    --shadow:0 1px 2px rgba(11,11,11,0.04), 0 8px 24px rgba(11,11,11,0.05);
+    --shadow-soft:0 1px 2px rgba(11,11,11,0.04);
+    --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --display:"Sora","Inter",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--plane);line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{margin:0;line-height:1.22;letter-spacing:-0.015em;font-weight:700;font-family:var(--display)}
+  h3{font-family:var(--sans)}
+  p{margin:0}
+  b,strong{font-weight:700}
+  .good-text{color:var(--green);font-weight:700}
+  .bad-text{color:var(--red);font-weight:700}
+
+  /* Top bar */
+  .topbar{border-bottom:1px solid var(--line-soft);background:#fff}
+  .topbar .inner{display:flex;align-items:center;justify-content:space-between;height:54px;gap:16px}
+  .brandmark{display:flex;align-items:center;gap:9px;font-weight:700;font-size:14px}
+  .brandmark .dot{width:24px;height:24px;border-radius:7px;background:linear-gradient(150deg,var(--blue),var(--green));display:flex;align-items:center;justify-content:center}
+  .brandmark .dot svg{width:13px;height:13px}
+  .topbar .who{font-size:12.5px;color:var(--ink-2)}
+  .topbar .who b{color:var(--ink)}
+
+  /* Hero: compact two-column card band */
+  .hero{background:
+    radial-gradient(900px 300px at 85% -60%, var(--blue-soft), transparent 60%),
+    radial-gradient(700px 260px at 0% -20%, var(--green-soft), transparent 55%);
+    border-bottom:1px solid var(--line-soft);
+    padding:30px 0 30px;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:0.07em;text-transform:uppercase;color:var(--blue);background:#fff;border:1px solid var(--line);padding:5px 11px;border-radius:999px;box-shadow:var(--shadow-soft)}
+  .eyebrow .tick{width:7px;height:7px;border-radius:50%;background:var(--green)}
+  .hero h1{font-size:27px;margin:14px 0 10px}
+  .hero .lede{font-size:14.5px;color:var(--ink-2)}
+  .hero .lede b{color:var(--ink)}
+  .factgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .fact{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:13px 14px;box-shadow:var(--shadow-soft)}
+  .fact .k{font-size:12px;color:var(--ink-2);line-height:1.4}
+  .fact .v{margin-top:7px}
+  .pill{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px}
+  .pill.red{background:var(--red-soft);color:var(--red)}
+  .pill.green{background:var(--green-soft);color:var(--green)}
+  .pill .g{width:7px;height:7px;border-radius:50%}
+  .pill.red .g{background:var(--red)}
+  .pill.green .g{background:var(--green)}
+
+  /* Sections */
+  section{padding:36px 0}
+  .sec-head{margin-bottom:20px}
+  .sec-head .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+  .sec-head h2{font-size:21px}
+  .sec-head p{color:var(--ink-2);font-size:14px}
+  .divider{height:1px;background:var(--line-soft);border:0;margin:0}
+
+  /* Findings */
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow-soft)}
+  .card .top{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+  .ic{width:32px;height:32px;border-radius:9px;flex:0 0 auto;display:flex;align-items:center;justify-content:center}
+  .ic svg{width:16px;height:16px}
+  .ic.red{background:var(--red-soft);color:var(--red)}
+  .ic.green{background:var(--green-soft);color:var(--green)}
+  .card h3{font-size:15px}
+  .card .body{font-size:13.5px;color:var(--ink-2)}
+  .card .body b{color:var(--ink)}
+  .card .fix{font-size:13px;margin-top:10px;background:var(--green-soft);border:1px solid rgba(12,138,77,0.18);border-radius:9px;padding:9px 11px;color:var(--ink)}
+  .card .fix b{color:var(--green)}
+
+  /* Funnel */
+  .funnel{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .stage{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:var(--shadow-soft);display:flex;flex-direction:column;gap:8px}
+  .stage .num{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:0.06em}
+  .stage h3{font-size:14px}
+  .stage .build{font-size:12.5px;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:8px}
+  .stage .build b{color:var(--green)}
+
+  /* Roadmap */
+  .phases{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .phase{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow-soft)}
+  .phase .tag{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;color:var(--blue)}
+  .phase .tag .n{width:22px;height:22px;border-radius:6px;background:var(--blue-soft);display:flex;align-items:center;justify-content:center;font-size:11.5px}
+  .phase h3{font-size:15px;margin:9px 0 2px}
+  .phase .range{font-size:12px;color:var(--muted);font-weight:600;margin-bottom:10px}
+  .checklist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+  .checklist li{position:relative;padding-left:24px;font-size:13px;color:var(--ink-2)}
+  .checklist li b{color:var(--ink)}
+  .checklist li svg{position:absolute;left:0;top:2px;width:15px;height:15px;color:var(--green)}
+
+  /* Deliverables */
+  .deliver{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .del{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 15px;box-shadow:var(--shadow-soft);display:flex;gap:11px}
+  .del .ic{width:30px;height:30px}
+  .del .ic svg{width:15px;height:15px}
+  .del h3{font-size:13.5px;margin-bottom:3px}
+  .del p{font-size:12.5px;color:var(--ink-2)}
+  .note-line{font-size:12.5px;color:var(--muted);margin-top:12px}
+
+  /* Report sample */
+  .report{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+  .report .rhead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line-soft);background:var(--plane)}
+  .report .rhead h3{font-size:14px}
+  .report .rhead span{font-size:11.5px;color:var(--muted)}
+  .tiles{display:grid;grid-template-columns:repeat(6,1fr)}
+  .tile{padding:14px 16px;border-right:1px solid var(--line-soft)}
+  .tile:last-child{border-right:0}
+  .tile .lab{font-size:11.5px;color:var(--ink-2);line-height:1.35;min-height:31px}
+  .tile .val{font-size:22px;font-weight:700;margin-top:5px;letter-spacing:-0.02em}
+  .tile .meta{font-size:11px;margin-top:3px;color:var(--muted)}
+  .tile .up{color:var(--green);font-weight:700}
+  .chartbox{padding:16px 18px 18px;border-top:1px solid var(--line-soft)}
+  .chartrow{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+  .chartbox .ctitle{font-size:13px;font-weight:700}
+  .chartbox .csub{font-size:11.5px;color:var(--muted)}
+  .bars{display:flex;align-items:flex-end;gap:12px;height:130px}
+  .bar-col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:100%}
+  .bar{width:60%;max-width:24px;background:linear-gradient(180deg,var(--blue),#1f5fb0);border-radius:4px 4px 2px 2px;position:relative}
+  .bar .cap{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:10.5px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+  .bar-col .mo{font-size:10.5px;color:var(--muted);font-weight:600}
+
+  /* Success */
+  .success{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--green);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow-soft)}
+  .success ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:9px 22px}
+  .success li{position:relative;padding-left:25px;font-size:13.5px;color:var(--ink-2)}
+  .success li b{color:var(--ink)}
+  .success li svg{position:absolute;left:0;top:2px;width:16px;height:16px;color:var(--green)}
+  .success .honest{margin-top:14px;font-size:13.5px;color:var(--ink);background:var(--green-soft);border:1px solid rgba(12,138,77,0.18);border-radius:10px;padding:11px 13px}
+  .success .honest b{color:var(--green)}
+
+  /* CTA */
+  .cta{margin:6px 0 44px}
+  .cta .box{background:linear-gradient(160deg,var(--navy-1),var(--navy-2));color:#fff;border-radius:18px;padding:26px 28px;box-shadow:0 16px 40px rgba(14,42,77,0.28);position:relative;overflow:hidden}
+  .cta .box::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(12,175,110,0.30),transparent 65%)}
+  .cta .toprow{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;position:relative;margin-bottom:12px}
+  .cta .glabel{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:0.07em;text-transform:uppercase;color:#8fe6bd;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.18);padding:5px 11px;border-radius:999px}
+  .cta h2{font-size:21px;position:relative}
+  .cta .sub{color:#cdd8e6;font-size:14px;position:relative;margin:8px 0 16px}
+  .cta .sub b{color:#fff}
+  .cta .aud{display:grid;grid-template-columns:1fr 1fr;gap:9px 24px;margin-bottom:18px;position:relative}
+  .cta .aud div{position:relative;padding-left:24px;font-size:13px;color:#e8eef6}
+  .cta .aud b{color:#8fe6bd}
+  .cta .aud svg{position:absolute;left:0;top:2px;width:15px;height:15px;color:#5fd6a6}
+  .cta .act{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;position:relative;border-top:1px solid rgba(255,255,255,0.14);padding-top:16px}
+  .cta .btn{background:#17b877;color:#04160d;font-weight:700;font-size:14px;padding:12px 20px;border-radius:11px;text-decoration:none;display:inline-block}
+  .cta .turn{font-size:12.5px;color:#9fe3c9;font-weight:600}
+
+  @media (max-width:920px){
+    .hero-grid{grid-template-columns:1fr}
+    .funnel{grid-template-columns:repeat(2,1fr) }
+    .phases,.deliver{grid-template-columns:1fr}
+    .tiles{grid-template-columns:repeat(3,1fr)}
+    .tile{border-bottom:1px solid var(--line-soft)}
+    .tile:nth-child(3n){border-right:0}
+  }
+  @media (max-width:620px){
+    .cards,.factgrid,.success ul,.cta .aud{grid-template-columns:1fr}
+    .funnel{grid-template-columns:1fr}
+    .tiles{grid-template-columns:1fr 1fr}
+    .tile:nth-child(2n){border-right:0}
+    .topbar .who{display:none}
+    .hero h1{font-size:23px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap inner">
+    <div class="brandmark">
+      <span class="dot">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3c3 4 6 7 6 10.5A6 6 0 0 1 6 13.5C6 10 9 7 12 3Z" fill="#fff"/></svg>
+      </span>
+      Growth Blueprint
+    </div>
+    <div class="who">Prepared for <b>DLP Irrigation, Jim's Irrigation</b>, Polk County, Florida</div>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="tick"></span> Local SEO and Google Ads, 8 month plan</span>
+      <h1>A clear plan to turn your website into a steady flow of local calls and form leads.</h1>
+      <p class="lede">Your business has real strengths: a <b>thirty year reputation</b>, honest owner led service, and a genuine page for every service and city you cover. What the website does not have yet is a way to be <b>found on Google</b> and a way to <b>measure the leads</b> it brings in. I checked your live site and your Google presence before writing a single word of this plan, and the four checks on the right show exactly where things stand today.</p>
+    </div>
+    <div class="factgrid">
+      <div class="fact">
+        <div class="k">Lead and call tracking installed on the site</div>
+        <div class="v"><span class="pill red"><span class="g"></span> None in place</span></div>
+      </div>
+      <div class="fact">
+        <div class="k">Presence in the Google Maps local results</div>
+        <div class="v"><span class="pill red"><span class="g"></span> Not showing</span></div>
+      </div>
+      <div class="fact">
+        <div class="k">Pages with a proper SEO title and description</div>
+        <div class="v"><span class="pill red"><span class="g"></span> 0 of 13 pages</span></div>
+      </div>
+      <div class="fact">
+        <div class="k">Contact page call button dials</div>
+        <div class="v"><span class="pill red"><span class="g"></span> A wrong number</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="row">
+        <span class="eyebrow"><span class="tick"></span> Where things stand today</span>
+        <h2>Four things are holding your new website back</h2>
+      </div>
+      <p>Every point below was checked directly on your live site and on Google using only public information, and every one of them is fixable. Each red card is a problem found today, and the green strip inside it is exactly what gets done about it in the first weeks of this engagement.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="top">
+          <span class="ic red">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>
+          </span>
+          <h3>Nothing is being measured yet</h3>
+        </div>
+        <p class="body">There is <span class="bad-text">no Google Analytics, no Tag Manager, and no conversion tracking</span> anywhere on the site. Your contact form works, but a submission is never recorded as a lead, so there is no way to see how many people visit, which pages bring calls, or what a lead costs you.</p>
+        <div class="fix"><b>The fix:</b> analytics, tag management, and call plus form tracking installed in week one, so every enquiry is counted from day one.</div>
+      </div>
+
+      <div class="card">
+        <div class="top">
+          <span class="ic red">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </span>
+          <h3>You are invisible where local customers look</h3>
+        </div>
+        <p class="body">A search for your business returns <span class="bad-text">no Google Business Profile</span>, and you do not appear in the Maps results for terms like sprinkler repair in Lakeland, while <span class="bad-text">competitors show up with dozens of reviews each</span>. Most local service calls start in exactly those map results.</p>
+        <div class="fix"><b>The fix:</b> claim and fully build your Google Business Profile, then grow reviews and posts across all four of your cities.</div>
+      </div>
+
+      <div class="card">
+        <div class="top">
+          <span class="ic red">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/></svg>
+          </span>
+          <h3>The on page basics are missing</h3>
+        </div>
+        <p class="body">Across all thirteen pages there are <span class="bad-text">no main headings, no meta descriptions, and no local business structured data</span>, and the page titles are generic with no service or city keywords. These are the first signals Google reads, and without them strong pages stay invisible for the searches that bring you work.</p>
+        <div class="fix"><b>The fix:</b> real titles, descriptions, headings, and local business markup written for every service and city page.</div>
+      </div>
+
+      <div class="card">
+        <div class="top">
+          <span class="ic red">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 9.5a5 5 0 0 0-7 0M18.5 6.5a9 9 0 0 0-13 0"/><path d="M12 17h.01"/><path d="M4 4l16 16"/></svg>
+          </span>
+          <h3>A call button dials the wrong number</h3>
+        </div>
+        <p class="body">On your contact page a visible button reads and dials <span class="bad-text">863 555 0190</span>, while your real number is <span class="good-text">863 581 4583</span>. A customer who taps that button reaches a dead line, which means a call you already earned is lost at the very last step.</p>
+        <div class="fix"><b>The fix:</b> corrected on day one, along with the inconsistent business name shown across the site.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="row">
+        <span class="eyebrow"><span class="tick"></span> How progress is measured</span>
+        <h2>From rankings to cost per lead, one connected path</h2>
+      </div>
+      <p>You asked to see how the work progresses from rankings to visibility to traffic to leads to cost per lead, and this is the exact chain your monthly report is built on. Red shows where each stage stands today, and green shows what gets built so the whole path becomes measurable.</p>
+    </div>
+
+    <div class="funnel">
+      <div class="stage">
+        <div class="num">STAGE 1</div>
+        <h3>Rankings</h3>
+        <span class="pill red"><span class="g"></span> No baseline</span>
+        <div class="build"><b>We build:</b> a tracked list of service and city keywords, measured from day one.</div>
+      </div>
+      <div class="stage">
+        <div class="num">STAGE 2</div>
+        <h3>Visibility</h3>
+        <span class="pill red"><span class="g"></span> Not in Maps</span>
+        <div class="build"><b>We build:</b> a full Business Profile and map presence across your four cities.</div>
+      </div>
+      <div class="stage">
+        <div class="num">STAGE 3</div>
+        <h3>Traffic</h3>
+        <span class="pill red"><span class="g"></span> Not measured</span>
+        <div class="build"><b>We build:</b> analytics that show organic visits by page and by city.</div>
+      </div>
+      <div class="stage">
+        <div class="num">STAGE 4</div>
+        <h3>Leads</h3>
+        <span class="pill red"><span class="g"></span> Not captured</span>
+        <div class="build"><b>We build:</b> call and form tracking so every enquiry counts as a lead.</div>
+      </div>
+      <div class="stage">
+        <div class="num">STAGE 5</div>
+        <h3>Cost per lead</h3>
+        <span class="pill red"><span class="g"></span> Unknown</span>
+        <div class="build"><b>We build:</b> a clear cost per lead from Google Ads, driven down as waste is cut.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="row">
+        <span class="eyebrow"><span class="tick"></span> First 90 days</span>
+        <h2>What comes first, and in what order</h2>
+      </div>
+      <p>The early priority is simple: fix what leaks leads, put measurement in place, and get you visible on the map before we scale up content and paid ads. That order matters, because every dollar spent on ads before tracking exists is a dollar you can never account for.</p>
+    </div>
+
+    <div class="phases">
+      <div class="phase">
+        <div class="tag"><span class="n">1</span> FOUNDATION</div>
+        <h3>Fix and measure</h3>
+        <div class="range">Days 1 to 15</div>
+        <ul class="checklist">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Correct the <b>wrong call number</b> and unify the business name across the site</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Install analytics, tag management, and <b>call and form conversion tracking</b></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Claim and set up the <b>Google Business Profile</b></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Record the <b>starting baseline</b> for rankings, traffic, and visibility</li>
+        </ul>
+      </div>
+
+      <div class="phase">
+        <div class="tag"><span class="n">2</span> LOCAL SEO</div>
+        <h3>Get found on Google</h3>
+        <div class="range">Days 16 to 45</div>
+        <ul class="checklist">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><b>Keyword and competitor research</b> for repair, troubleshooting, and installation</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Write real <b>titles, descriptions, and headings</b> for every service and city page</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Add <b>local business structured data</b> and clean up the technical basics</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Build <b>local citations</b> with one consistent name, address, and phone</li>
+        </ul>
+      </div>
+
+      <div class="phase">
+        <div class="tag"><span class="n">3</span> GOOGLE ADS</div>
+        <h3>Turn on paid leads</h3>
+        <div class="range">Days 46 to 90</div>
+        <ul class="checklist">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Launch a <b>search campaign</b> on high intent terms across your four cities</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Wire <b>conversion tracking</b> for calls and form submissions from ads</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Add <b>negative keywords</b> and cut wasted spend every single week</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Deliver the first full <b>monthly report</b> with leads and cost per lead</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="row">
+        <span class="eyebrow"><span class="tick"></span> Your monthly budget</span>
+        <h2>What you receive every month</h2>
+      </div>
+      <p>One monthly scope that covers search visibility, the map, and paid leads, with a single report that ties everything back to booked work. Google advertising spend is billed separately by Google, exactly as set out in your brief.</p>
+    </div>
+
+    <div class="deliver">
+      <div class="del">
+        <span class="ic green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+        <div><h3>Local, on page, and technical SEO</h3><p>Ongoing page optimisation, new service and city content, and technical upkeep.</p></div>
+      </div>
+      <div class="del">
+        <span class="ic green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+        <div><h3>Google Business Profile</h3><p>Profile management, regular posts, and steady review growth.</p></div>
+      </div>
+      <div class="del">
+        <span class="ic green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-7-7 18-2.5-7.5L3 11Z"/></svg></span>
+        <div><h3>Google Ads management</h3><p>Keyword work, ongoing optimisation, negative keywords, and wasted spend control.</p></div>
+      </div>
+      <div class="del">
+        <span class="ic green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-6M6 20v-3M18 20v-9"/><path d="M4 20h16"/></svg></span>
+        <div><h3>Conversion and call tracking</h3><p>Every call and form kept accurate so leads are never guessed at.</p></div>
+      </div>
+      <div class="del">
+        <span class="ic green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+        <div><h3>One clear monthly report</h3><p>Rankings, impressions, traffic, map visibility, leads, ads results, and cost per lead.</p></div>
+      </div>
+      <div class="del">
+        <span class="ic green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h.01M12 10h.01M16 10h.01M21 12a8 8 0 0 1-11.5 7.2L3 21l1.8-6.5A8 8 0 1 1 21 12Z"/></svg></span>
+        <div><h3>A plain summary of the work</h3><p>What was done this month, what it changed, and what comes next.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="row">
+        <span class="eyebrow"><span class="tick"></span> The report you will get</span>
+        <h2>A sample of your monthly dashboard</h2>
+      </div>
+      <p>This is the layout you receive each month. The figures below are placeholders that illustrate the format rather than projections for your account, and every number in the real report ties back to <b>leads and cost</b>, never to vanity metrics.</p>
+    </div>
+
+    <div class="report">
+      <div class="rhead">
+        <h3>Monthly performance snapshot</h3>
+        <span>Sample layout with placeholder figures</span>
+      </div>
+      <div class="tiles">
+        <div class="tile">
+          <div class="lab">Tracked keywords in top ten</div>
+          <div class="val">18</div>
+          <div class="meta"><span class="up">+5</span> vs last month</div>
+        </div>
+        <div class="tile">
+          <div class="lab">Google impressions</div>
+          <div class="val">24.6K</div>
+          <div class="meta"><span class="up">+31%</span> vs last month</div>
+        </div>
+        <div class="tile">
+          <div class="lab">Organic visits</div>
+          <div class="val">1,120</div>
+          <div class="meta"><span class="up">+22%</span> vs last month</div>
+        </div>
+        <div class="tile">
+          <div class="lab">Map profile actions</div>
+          <div class="val">340</div>
+          <div class="meta"><span class="up">+48%</span> calls and clicks</div>
+        </div>
+        <div class="tile">
+          <div class="lab">Tracked leads</div>
+          <div class="val">37</div>
+          <div class="meta"><span class="up">+12</span> calls and forms</div>
+        </div>
+        <div class="tile">
+          <div class="lab">Cost per lead from ads</div>
+          <div class="val">$31</div>
+          <div class="meta"><span class="up">down</span> from $54</div>
+        </div>
+      </div>
+      <div class="chartbox">
+        <div class="chartrow">
+          <span class="ctitle">Tracked leads per month</span>
+          <span class="csub">Sample figures shown only to illustrate the report format</span>
+        </div>
+        <div class="bars">
+          <div class="bar-col"><div class="bar" style="height:22%"><span class="cap">6</span></div><span class="mo">M1</span></div>
+          <div class="bar-col"><div class="bar" style="height:34%"><span class="cap">11</span></div><span class="mo">M2</span></div>
+          <div class="bar-col"><div class="bar" style="height:46%"><span class="cap">17</span></div><span class="mo">M3</span></div>
+          <div class="bar-col"><div class="bar" style="height:56%"><span class="cap">22</span></div><span class="mo">M4</span></div>
+          <div class="bar-col"><div class="bar" style="height:68%"><span class="cap">28</span></div><span class="mo">M5</span></div>
+          <div class="bar-col"><div class="bar" style="height:78%"><span class="cap">33</span></div><span class="mo">M6</span></div>
+          <div class="bar-col"><div class="bar" style="height:90%"><span class="cap">39</span></div><span class="mo">M7</span></div>
+          <div class="bar-col"><div class="bar" style="height:100%"><span class="cap">44</span></div><span class="mo">M8</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="row">
+        <span class="eyebrow"><span class="tick"></span> After eight months</span>
+        <h2>What realistic success looks like</h2>
+      </div>
+      <p>No guaranteed number one rankings and no vanity metrics, because you were clear about that and it is also the only honest way to work. This is where a steady, well run eight months should take you.</p>
+    </div>
+
+    <div class="success">
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A <b>measured baseline</b> from month one, so every gain is proven rather than claimed</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Steady <b>ranking gains</b> on the service and city terms that bring real work</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A consistent presence in the <b>map results</b> across all four of your cities</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><b>Organic traffic</b> that grows month over month from a real starting point</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A dependable flow of <b>tracked calls and form leads</b> you can see and count</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A <b>cost per lead</b> from ads that falls as wasted spend is cut away</li>
+      </ul>
+      <div class="honest">Success here is judged one way: <b>more qualified local leads, measured honestly, at a cost you can see and control.</b> Every line of the monthly report leads back to that.</div>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="wrap">
+    <div class="box">
+      <div class="toprow">
+        <h2>See the full picture before you decide anything.</h2>
+        <span class="glabel">Free audit within 24 hours</span>
+      </div>
+      <p class="sub">Before you commit to anything, let me send you a <b>free, no obligation audit</b> of your website, your Google presence, and your closest Polk County competitors, delivered to you <b>within 24 hours</b> of your reply. It will cover four things.</p>
+      <div class="aud">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A <b>ranking and visibility check</b> for your core service and city search terms</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A full list of the <b>on page and tracking fixes</b> your site needs right now</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A side by side look at how <b>competitors are winning</b> local jobs today</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A short list of the <b>first quick wins</b> we would tackle together in week one</div>
+      </div>
+      <div class="act">
+        <a class="btn" href="#">Reply to this proposal to claim your free audit</a>
+        <span class="turn">Within 24 hours. No cost. No obligation.</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
